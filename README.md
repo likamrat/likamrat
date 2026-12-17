@@ -6,7 +6,7 @@ I work on Microsoft Work IQ, figuring out how AI agents use tools and data and h
 
 - [Work IQ Request Explorer (WIRE)](https://github.com/likamrat/wire): See which Work IQ tools ran, what they returned, and where they failed.
 - [TypeThat](https://github.com/likamrat/TypeThat): A standalone Windows app for typing saved text into other apps at a pace you choose.
-- [GitHub Copilot Canvas Apps](https://github.com/likamrat/ghcp-canvas-apps): Extensions for finding files, saving ideas, and checking session context alongside your chats.
+- [GitHub Copilot Canvas Apps](https://github.com/likamrat/ghcp-canvas-apps): Extensions that open beside your chats and keep their data on your device.
 
 ## Agent skills
 
@@ -17,7 +17,7 @@ I write skills for workflows I want to reuse.
 
 ## Past projects
 
-- [Arc Jumpstart](https://jumpstart.azure.com/): I created this open-source program for cloud and edge deployment automation and hands-on learning.
+- [Arc Jumpstart](https://jumpstart.azure.com/): Open-source guides and automation for trying Azure Arc in cloud and edge environments.
 
 ## Articles
 
