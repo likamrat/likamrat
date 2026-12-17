@@ -5,7 +5,7 @@ I work on Microsoft Work IQ, figuring out how AI agents use tools and data and h
 ## Current projects
 
 - [Work IQ Request Explorer (WIRE)](https://github.com/likamrat/wire): See which Work IQ tools ran, what they returned, and where they failed.
-- [TypeThat](https://github.com/likamrat/TypeThat): A standalone Windows app for typing saved text into other apps at a pace you choose. Version 1.0 is in development.
+- [TypeThat](https://github.com/likamrat/TypeThat): A standalone Windows app for typing saved text into other apps at a pace you choose.
 - [GitHub Copilot Canvas Apps](https://github.com/likamrat/ghcp-canvas-apps): Extensions for finding files, saving ideas, and checking session context alongside your chats.
 
 ## Past projects
