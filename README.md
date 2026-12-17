@@ -10,7 +10,10 @@ I work on Microsoft Work IQ, figuring out how AI agents use tools and data and h
 
 ## Agent skills
 
-[Skills To Do Work](https://github.com/likamrat/skills): Reusable skills for customer discovery and evidence-based readouts.
+I write skills for agents working with customers.
+
+- [fde-engagement](https://github.com/likamrat/skills/tree/main/skills/fde/fde-engagement): Investigate customer workflows and plan delivery.
+- [fde-readout](https://github.com/likamrat/skills/tree/main/skills/fde/fde-readout): Turn findings into a decision brief.
 
 ## Past projects
 
