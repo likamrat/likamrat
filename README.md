@@ -10,10 +10,11 @@ I work on Microsoft Work IQ, figuring out how AI agents use tools and data and h
 
 ## Agent skills
 
-I write skills for workflows I want to reuse.
+I write [skills](https://github.com/likamrat/skills) for workflows I want to reuse.
 
 - [fde-engagement](https://github.com/likamrat/skills/tree/main/skills/fde/fde-engagement): Map a workflow before deciding what to build.
 - [fde-readout](https://github.com/likamrat/skills/tree/main/skills/fde/fde-readout): Turn findings into a decision brief.
+- [html-slides-editorial](https://github.com/likamrat/skills/tree/main/skills/presentations/html-slides-editorial): Turn notes, charts and diagrams into a single offline HTML presentation.
 
 ## Past projects
 
